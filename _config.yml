@@ -1,14 +1,22 @@
 title: Econ Blog
-description: Econ blog
-author: hasnain
+description: Economics writing by Hasnain Khurram
 url: "https://HasnainKhurram.github.io"
 
-remote_theme: "mmistakes/minimal-mistakes@4.27.3"
-minimal_mistakes_skin: "default"
+remote_theme: daattali/beautiful-jekyll
+
+author:
+  name: Hasnain Khurram
+
+navbar-links:
+  About: "about"
+  Tags: "tags"
+
+footer-links:
+  github: HasnainKhurram
+  email: "mkchaudhry17@gmail.com"
 
 plugins:
   - jekyll-remote-theme
-  - jekyll-include-cache
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap

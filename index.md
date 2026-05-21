@@ -1,4 +1,5 @@
 ---
 layout: home
-author_profile: true
+title: Econ Blog
+subtitle: Economics writing by Hasnain Khurram
 ---
